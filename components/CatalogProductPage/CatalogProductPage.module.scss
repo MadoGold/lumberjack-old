@@ -1,0 +1,29 @@
+.productPage {
+  min-height: calc(100vh - 120px - 140px);
+  padding-top: 87px;
+  padding-bottom: 87px;
+  background: #3B4B58 url("../../public/logo-big-bg.svg") no-repeat left bottom -40px;
+
+  &__container {
+    margin-top: 0;
+    height: 100%;
+  }
+
+  &__title {
+    text-align: center;
+    margin-bottom: 82px;
+    font-family: 'Russo One', 'Monseratt', Arial, sans-serif;
+    font-weight: 400;
+    font-size: 35px;
+  }
+
+  @media (max-width: 1024px) {
+    padding-top: 40px;
+    padding-bottom: 40px;
+
+    &__title {
+      margin-bottom: 40px;
+      font-size: 24px;
+    }
+  }
+}

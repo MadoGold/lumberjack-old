@@ -1,0 +1,83 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 33.3%;
+  max-width: 400px;
+  padding: 29px;
+  background-color: #fff;
+  border-radius: 9px;
+  opacity: 0;
+  z-index: 5;
+
+  &:not(:last-of-type) {
+    margin-right: 20px;
+  }
+
+  &__title {
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Russo One', 'Monseratt', Arial, sans-serif;
+    text-transform: uppercase;
+    font-weight: 400;
+    font-size: 25px;
+    color: #2B3842;
+  }
+
+  &__text {
+    font-weight: 600;
+    color: #3A4D5A;
+    margin-bottom: auto;
+  }
+
+  &__icon {
+    margin-left: 12px;
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+  }
+
+  @media (max-width: 1024px) {
+    padding: 15px;
+    width: 33.3%;
+
+    &__title {
+      margin-bottom: 8px;
+      font-size: 18px;
+    }
+
+    &__icon {
+      height: 24px;
+      margin-left: 8px;
+    }
+
+    &__text {
+      font-size: 14px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding: 10px;
+    margin: 10px;
+    width: 33.3%;
+    min-width: 180px;
+
+    &:not(:last-of-type) {
+      margin-right: 10px;
+    }
+
+    &__title {
+      margin-bottom: 8px;
+      font-size: 16px;
+    }
+
+    &__icon {
+      height: 20px;
+    }
+
+    &__text {
+      font-size: 12px;
+    }
+  }
+}

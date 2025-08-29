@@ -1,0 +1,90 @@
+.footer {
+  padding: 15px 0;
+  z-index: 9;
+  background-color: #23303A;
+
+  &__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1440px;
+  }
+
+  &__logo {
+    margin-bottom: 8px;
+    width: 107px;
+    height: 70px;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+
+    img {
+      object-fit: contain;
+    }
+  }
+
+  &__social {
+    display: flex;
+    align-items: center;
+
+    li:not(:last-child) {
+      margin-right: 13px;
+    }
+  }
+
+  &__contacts {
+    max-width: 346px;
+    font-weight: 600;
+    font-size: 17px;
+    color: #FFFFFF;
+
+    li {
+      position: relative;
+      padding-left: 25px;
+
+      &:not(:last-child) {
+        margin-bottom: 12px;
+      }
+
+      &:before {
+        content: "";
+        position: absolute;
+        top: 3px;
+        left: 0;
+        width: 16px;
+        height: 16px;
+      }
+    }
+  }
+
+  &__mail:before {
+    background: url("../../public/footer-icons/mail.svg") no-repeat center / contain;
+  }
+
+  &__tel:before {
+    background: url("../../public/footer-icons/call.svg") no-repeat center / contain;
+  }
+
+  &__address:before {
+    background: url("../../public/footer-icons/address.svg") no-repeat center / contain;
+  }
+
+  &__politics {
+    display: block;
+    margin-top: 20px;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  @media (max-width: 600px) {
+    &__container {
+      flex-direction: column;
+    }
+
+    &__contacts {
+      margin-top: 15px;
+    }
+  }
+}

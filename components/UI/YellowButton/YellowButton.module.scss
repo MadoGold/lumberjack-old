@@ -1,0 +1,21 @@
+.yellowButton {
+  display: inline-block;
+  padding: 25px 70px;
+  font-weight: 700;
+  font-size: 22px;
+  color: #23303A;
+  background: linear-gradient(180deg, #FFCB00 0%, #FCC900 123.7%);
+  border-radius: 13px;
+  box-shadow: 0 4px 20px #6F8EA7;
+  transition: all .3s ease-in-out;
+
+  &:hover {
+    transform: scale(1.01) translateY(-5px);
+    box-shadow: 0 4px 20px rgba(255, 203, 0, 0.5);
+  }
+
+  @media (max-width: 425px) {
+    padding: 15px 30px;
+    font-size: 16px;
+  }
+}

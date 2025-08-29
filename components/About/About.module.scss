@@ -1,0 +1,61 @@
+.about {
+  padding: 57px 0 42px 0;
+  position: relative;
+  background-color: #6B7E8D;
+  background-image: url("../../public/about/chainsaw.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: bottom right;
+  color: #FFFFFF;
+
+  @media (max-width: 1440px) {
+    text-shadow: 0 0 5px #000;
+  }
+
+  @media (max-width: 1024px) {
+    padding: 25px 0 20px 0;
+    background-image: none;
+    text-shadow: none;
+  }
+
+  &__container {
+    margin-top: 0;
+  }
+
+  &__inner {
+    max-width: 1000px;
+  }
+
+  &__title {
+    margin-bottom: 36px;
+    font-family: 'Russo One', 'Monseratt', Arial, sans-serif;
+    font-weight: 400;
+    font-size: 35px;
+
+    @media (max-width: 1024px) {
+      font-size: 24px;
+    }
+
+    span {
+      color: #FFCB00;
+      text-transform: uppercase;
+    }
+  }
+
+  &__text {
+    font-weight: 600;
+    font-size: 20px;
+
+    @media (max-width: 1024px) {
+      font-size: 14px;
+    }
+
+    b {
+      font-weight: 800;
+    }
+
+    &:not(:last-of-type) {
+      margin-bottom: 24px;
+    }
+  }
+}
